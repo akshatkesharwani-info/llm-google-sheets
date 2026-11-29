@@ -1,0 +1,31 @@
+id,feedback,true_sentiment,true_category,llm_sentiment,llm_category,llm_priority,llm_summary
+1,My order came 5 days late and the box was damaged.,Negative,Delivery,Negative,Delivery,High,Order arrived late and box was damaged
+2,"Super fast delivery, got it next morning!",Positive,Delivery,Positive,Delivery,Low,"Super fast delivery, arrived next morning"
+3,"The shoes look exactly like the photos, great quality.",Positive,Product Quality,Positive,Product Quality,Low,"Shoes match photos, great quality."
+4,"Charged twice for the same order, please fix this.",Negative,Billing,Negative,Billing,High,Charged twice for same order
+5,Support agent solved my problem in 5 minutes. Very helpful.,Positive,Customer Support,Positive,Customer Support,Low,Agent resolved issue quickly and was helpful
+6,App keeps crashing when I try to pay.,Negative,App/Website,Negative,App/Website,High,App crashes during payment process
+7,"Product is okay, nothing special.",Neutral,Product Quality,Neutral,Product Quality,Low,"Okay product, nothing special"
+8,Nobody replied to my email for a week.,Negative,Customer Support,Negative,Customer Support,High,No email response for a week
+9,The website is easy to use and checkout was smooth.,Positive,App/Website,Positive,App/Website,Low,Website easy to use and checkout smooth
+10,Refund still not received after 3 weeks.,Negative,Billing,Negative,Billing,High,Refund not received after three weeks
+11,The phone case broke in two days.,Negative,Product Quality,Negative,Product Quality,High,Phone case broke within two days
+12,Delivery person was polite and called before arriving.,Positive,Delivery,Positive,Delivery,Low,Polite delivery person called before arriving.
+13,Invoice shows wrong tax amount.,Negative,Billing,Negative,Billing,High,Incorrect tax amount on invoice
+14,Chat support was slow but the issue got fixed in the end.,Neutral,Customer Support,Neutral,Customer Support,Medium,Support slow but issue resolved
+15,Search on the app never shows the right items.,Negative,App/Website,Negative,App/Website,High,Search returns irrelevant items in the app
+16,Package arrived on the expected date.,Neutral,Delivery,Positive,Delivery,Low,Package arrived on expected date.
+17,"Love the fabric, very soft and comfortable.",Positive,Product Quality,Positive,Product Quality,Low,Fabric is soft and comfortable
+18,"Got a discount applied automatically, billing was clear.",Positive,Billing,Positive,Billing,Low,"Automatic discount applied, billing clear."
+19,Support team was rude and hung up on me.,Negative,Customer Support,Negative,Customer Support,High,Rude support staff hung up on customer
+20,The new app update made everything faster.,Positive,App/Website,Positive,App/Website,Low,App update improved speed significantly
+21,Item was missing from the package.,Negative,Delivery,Negative,Delivery,High,Item missing from package
+22,"Battery life is average, works fine for daily use.",Neutral,Product Quality,Neutral,Product Quality,Low,"Average battery life, fine for daily use"
+23,I could not find where to download my invoice on the website.,Negative,App/Website,Negative,App/Website,Medium,Unable to locate invoice download on website
+24,"Subscription fee is fine, no surprise charges.",Neutral,Billing,Positive,Billing,Low,"No surprise charges, subscription fee acceptable."
+25,"Customer care called me back the same day, thanks!",Positive,Customer Support,Positive,Customer Support,Low,"Prompt callback from customer care, appreciated"
+26,Courier left my parcel outside in the rain.,Negative,Delivery,Negative,Delivery,High,Parcel left outside in rain
+27,The laptop stand is sturdy and worth the price.,Positive,Product Quality,Positive,Product Quality,Low,"Sturdy laptop stand, good value for price."
+28,"Login page needs an OTP every time, so annoying.",Negative,App/Website,Negative,App/Website,Medium,OTP required on every login is annoying
+29,"Support gave me a basic answer, not much detail.",Neutral,Customer Support,Negative,Customer Support,Medium,"Support gave basic answer, lacking detail"
+30,Payment page loaded fine and the bill matched my cart.,Neutral,Billing,Positive,Billing,Low,Payment page worked and bill matched cart
